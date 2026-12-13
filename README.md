@@ -1,5 +1,7 @@
 # Agent 工作指南
 
+配套 Skills 见公开仓库 [dabaige-skills](https://github.com/dabaige53/dabaige-skills)。工作流可直接查看 [wu-mode](https://github.com/dabaige53/dabaige-skills/tree/main/skills/workflow/wu-mode) 和 [Playbooks](https://github.com/dabaige53/dabaige-skills/tree/main/skills/workflow/wu-mode/playbooks)。
+
 [行为规范](docs/AGENTS.md) 是各客户端共用的全局指令。将 [Codex 附加提示词](docs/codex-extra.md) 放入「仅给 Codex」。其他产品的专属规则也只追加到对应客户端。
 
 按任务读取对应文件，同一对话复用已读内容。
