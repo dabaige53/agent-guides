@@ -1,0 +1,3 @@
+[submodule "skills"]
+	path = skills
+	url = https://github.com/dabaige53/dabaige-skills.git
