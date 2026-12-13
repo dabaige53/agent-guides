@@ -1,10 +1,10 @@
 # Agent 工作指南
 
-**[一键部署提示词](DEPLOY.md)** · [服务器更新与 Magpie S3 发布](docs/deployment.md) · [Codex](docs/harnesses/codex.md) · [Antigravity](docs/harnesses/antigravity.md)
+**[AI 部署入口](llm.md) · [自动更新检查](docs/updates.md)** · [服务器更新与 Magpie S3 发布](docs/deployment.md) · [Codex](docs/harnesses/codex.md) · [Antigravity](docs/harnesses/antigravity.md)
 
-在目标机复制部署提示词。各服务器从这里读取协作规则，按本机环境接收 Magpie S3 配置。
+在目标机读取 llm.md。各服务器从这里读取协作规则，按本机环境接收 Magpie S3 配置。
 
-配套 Skills 见公开仓库 [dabaige-skills](https://github.com/dabaige53/dabaige-skills)。工作流可直接查看 [wu-mode](https://github.com/dabaige53/dabaige-skills/tree/main/skills/workflow/wu-mode) 和 [Playbooks](https://github.com/dabaige53/dabaige-skills/tree/main/skills/workflow/wu-mode/playbooks)。
+配套 Skills 见公开仓库 [dabaige-skills](https://github.com/dabaige53/dabaige-skills/tree/main/skills)。工作流可直接查看 [wu-mode](https://github.com/dabaige53/dabaige-skills/tree/main/skills/workflow/wu-mode) 和 [Playbooks](https://github.com/dabaige53/dabaige-skills/tree/main/skills/workflow/wu-mode/playbooks)。
 
 [行为规范](docs/AGENTS.md) 是各客户端共用的全局指令。将 [Codex 附加提示词](docs/codex-extra.md) 放入「仅给 Codex」。其他产品的专属规则也只追加到对应客户端。
 
@@ -18,9 +18,9 @@
 | 使用子代理、并行写入或隔离工作区 | [委派与隔离](docs/delegation.md) |
 | 运行项目、使用浏览器或桌面应用 | [本地运行](docs/local-runtime.md) |
 | 新增或修改测试、选择验证范围 | 全局指令中的「测试必要性、范围与标记」 |
-| 设计或修改界面 | [wu-mode 的 UI Implementation](https://github.com/dabaige53/dabaige-skills/blob/490708798f2c1888f9c6a1565844bb380dd9b56e/skills/workflow/wu-mode/playbooks/ui-implementation.md) |
+| 设计或修改界面 | [wu-mode 的 UI Implementation](https://github.com/dabaige53/dabaige-skills/blob/main/skills/workflow/wu-mode/playbooks/ui-implementation.md) |
 
-在全局指令中保留授权限制和文件索引。跨设备引用时固定到审查过的 Git 提交，更新前检查差异。这里的操作说明不授予执行权限。
+在全局指令中保留授权限制和文件索引。跨设备引用跟随 main，更新前检查差异。这里的操作说明不授予执行权限。
 
 尚未切换的客户端可继续使用旧版[测试指南](docs/testing.md)和[界面指南](docs/interface.md)。
 

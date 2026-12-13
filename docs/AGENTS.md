@@ -16,7 +16,7 @@
 - 项目文档统一放在项目根目录的 `docs/` 中。
 - Python 优先使用项目环境；否则使用本机环境变量 `WU_PYTHON` 指定的解释器。变量缺失或解释器不可用时，说明情况，获得用户授权后再安装或切换环境。
 - 只实现当前需求和有证据的问题。为假设中的边缘情况增加复杂度前，说明具体失败情况、发生可能性和维护成本，并取得用户同意；不擅自扩大范围。
-- 已获当前任务授权后，macOS 桌面应用通过 `open -a "应用名"` 启动；命令须申请沙盒外执行，不在受限沙盒内直接运行 `.app/Contents/MacOS/` 中的图形程序。具体要求见[本地运行](https://raw.githubusercontent.com/dabaige53/agent-guides/3bfcd2c1f3128d44917c853319de93009b6954bf/docs/local-runtime.md)。
+- 已获当前任务授权后，macOS 桌面应用通过 `open -a "应用名"` 启动；命令须申请沙盒外执行，不在受限沙盒内直接运行 `.app/Contents/MacOS/` 中的图形程序。具体要求见[本地运行](https://raw.githubusercontent.com/dabaige53/agent-guides/main/docs/local-runtime.md)。
 
 ## 简洁与范围
 
@@ -33,9 +33,9 @@
 
 ## 按需阅读
 
-以下公共指南位于 `dabaige53/agent-guides` 仓库的 `docs/` 目录。直接将文件名接在以下固定版本地址之后读取。同一对话复用已读取的内容。
+以下公共指南位于 `dabaige53/agent-guides` 仓库的 `docs/` 目录。直接将文件名接在以下main 分支地址之后读取。同一对话复用已读取的内容。
 
-`https://raw.githubusercontent.com/dabaige53/agent-guides/3bfcd2c1f3128d44917c853319de93009b6954bf/docs/`
+`https://raw.githubusercontent.com/dabaige53/agent-guides/main/docs/`
 
 - 日常回复首次读取 `TERMS.md`，同一对话复用；全局用词含义不清时查 `GLOSSARY.md` 对应定义。项目业务术语以项目的 `GLOSSARY.md` 或 `GLOSSARY-MAP.md` 为准。
 - 读取指令引用的文件时，绝对路径直接使用；相对路径按引用文件所在目录解析，不按 shell 当前目录猜测。多个无依赖的文件分别读取，不用 `&&` 串联；读取失败时检查解析后的路径，再报告具体缺失文件。
